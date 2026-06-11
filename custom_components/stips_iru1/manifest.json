@@ -1,0 +1,14 @@
+{
+  "domain": "stips_iru1",
+  "name": "STIPS IR Remote",
+  "version": "0.2.2",
+  "documentation": "https://github.com/stips/iru1",
+  "dependencies": [],
+  "codeowners": [
+    "@stips"
+  ],
+  "config_flow": true,
+  "requirements": [
+    "stips-api-bridge==0.1.0"
+  ]
+}
